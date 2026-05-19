@@ -2,8 +2,9 @@
 <h3 align="center">🚀 Fullstack Developer • Turning ideas into reality, one commit at a time</h3>
 
 <p align="center">
-  I build impactful web and mobile applications, contribute to open source, and explore the ever-evolving world of modern web technologies. <br/>
-  Always learning. Always shipping. 💻✨
+  Software developer based in Nepal 🇳🇵, building across web, mobile, and desktop. <br/>
+  I work with <b>Next.js</b> and <b>React Native</b> for product velocity, and I'm increasingly drawn to <b>Rust</b> and <b>Tauri</b> for building fast, lightweight, native-feeling desktop apps. <br/>
+  When I'm not coding, you'll find me deep in the computational side of <b>Vedic astrology</b> — bridging ancient systems with modern software. ✨
 </p>
 
 ---
@@ -11,7 +12,7 @@
 ## 🛠️ Tech I Work With
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,reactnative,typescript,nodejs,fastapi,python,postgres,tailwind,docker,git,linux" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=rust,tauri,nextjs,react,reactnative,typescript,nodejs,tailwind,docker,git,linux" alt="Tech Stack" />
 </p>
 
 ---
@@ -24,22 +25,20 @@
 
 ---
 
-## 🏆 Stats at a Glance
+## 🌱 Currently Building
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=arjunghimire&count_private=true&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=arjunghimire&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="48%" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arjunghimire&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
-</div>
+- 🔭 **Jyotish Sarathi** — Professional-grade Vedic astrology software with deep computational accuracy (Shadbala, Sripati Bhava, multiple ayanamsha systems) → [jyotishsarathi.com](https://jyotishsarathi.com)
+- 🦀 Exploring **Rust + Tauri** for building cross-platform desktop apps that are fast, small, and feel truly native
 
 ---
 
-## 🌱 Currently Building
+## 💡 What I Care About
 
-- 🔭 **Jyotish Sarathi** — Professional-grade Vedic astrology software → [jyotishsarathi.com](https://jyotishsarathi.com)
+- ⚡ Building **offline-first, privacy-respecting** apps that just work
+- 🦀 Writing software that's **fast, small, and memory-safe** — Rust is the future
+- 🧮 Solving problems where **domain depth** meets clean engineering
+- 🌍 Crafting software that serves both **global users** and the **Nepali community**
+- 📚 Always learning — whether it's a new framework or a 2,000-year-old system
 
 ---
 
