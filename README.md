@@ -1,5 +1,5 @@
 <!-- Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Arjun%20Ghimire&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fullstack%20Developer%20%E2%80%A2%20Web%20%E2%80%A2%20Mobile%20%E2%80%A2%20Desktop&descAlignY=58&descSize=18" width="100%" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Arjun%20Ghimire&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Developer%20%E2%80%A2%20Builder%20%E2%80%A2%20Problem%20Solver&descAlignY=58&descSize=18" width="100%" alt="Header" />
 
 <p align="center">
   <a href="https://committers.top/nepal_private#arjunghimire">
@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/arjunghimire">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=%24+whoami;Fullstack+Developer+from+Nepal+%F0%9F%87%B3%F0%9F%87%B5;Next.js+%7C+React+Native+%7C+Rust+%7C+Tauri;Building+fast%2C+native-feeling+apps;git+commit+-m+%22ship+it%22+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=%24+whoami;AI+Developer+from+Nepal+%F0%9F%87%B3%F0%9F%87%B5;Idea+%E2%86%92+Prompt+%E2%86%92+Product;Any+stack.+Any+platform.;git+commit+-m+%22ship+it%22+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </p>
 
@@ -22,52 +22,24 @@
 
 ---
 
-### `> cat about_me.rs`
+### `> cat system_prompt.yaml`
 
-```rust
-struct Developer {
-    name: &'static str,
-    location: &'static str,
-    role: &'static str,
-    stack: Stack,
-    currently_learning: &'static [&'static str],
-    values: &'static [&'static str],
-}
+```yaml
+name: Arjun Ghimire
+role: AI Developer
+location: Nepal 🇳🇵
 
-struct Stack {
-    web: &'static [&'static str],
-    mobile: &'static [&'static str],
-    desktop: &'static [&'static str],
-    backend: &'static [&'static str],
-}
+stack: whatever the problem needs
+superpower: turning ideas into shipped products with AI
 
-const ARJUN: Developer = Developer {
-    name: "Arjun Ghimire",
-    location: "Nepal 🇳🇵",
-    role: "Fullstack Developer",
-    stack: Stack {
-        web: &["Next.js", "React", "TypeScript", "Tailwind"],
-        mobile: &["React Native"],
-        desktop: &["Rust", "Tauri"],
-        backend: &["Node.js", "PostgreSQL", "Docker"],
-    },
-    currently_learning: &["Rust internals", "Systems performance"],
-    values: &["fast", "small", "offline-first", "privacy-respecting"],
-};
+workflow:
+  - understand the problem
+  - prompt
+  - review
+  - ship
 
-fn main() {
-    println!("Thanks for stopping by! Let's build something 🚀");
-}
+motto: "If you can describe it, you can build it."
 ```
-
----
-
-### `> ls ./tech-stack`
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,rust,nextjs,react,nodejs,tailwind&theme=dark&perline=7" alt="Languages and frameworks" /><br/>
-  <img src="https://skillicons.dev/icons?i=tauri,postgres,docker,git,github,linux,vscode&theme=dark&perline=7" alt="Tools" />
-</p>
 
 ---
 
