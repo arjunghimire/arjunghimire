@@ -22,23 +22,26 @@
 
 ---
 
-### `> cat system_prompt.yaml`
+### `> cat about_me.py`
 
-```yaml
-name: Arjun Ghimire
-role: AI Developer
-location: Nepal 🇳🇵
+```python
+class ArjunGhimire(Developer):
+    """AI developer from Nepal 🇳🇵. Ideas in, shipped products out."""
 
-stack: whatever the problem needs
-superpower: turning ideas into shipped products with AI
+    role       = "AI Developer"
+    stack      = "whatever the problem needs"
+    platforms  = ["web", "mobile", "desktop", "anything else"]
+    superpower = "turning plain English into working software"
+    values     = ["ship fast", "keep it simple", "own the outcome"]
 
-workflow:
-  - understand the problem
-  - prompt
-  - review
-  - ship
+    def build(self, idea: str) -> Product:
+        problem = self.understand(idea)    # think before typing
+        draft   = self.prompt(problem)     # let AI do the heavy lifting
+        product = self.review(draft)       # taste and judgment stay human
+        return product.ship()
 
-motto: "If you can describe it, you can build it."
+    def say_hi(self) -> str:
+        return "Thanks for stopping by! Got an idea? Let's build it 🚀"
 ```
 
 ---
