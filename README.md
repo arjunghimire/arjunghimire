@@ -1,61 +1,99 @@
-<h1 align="center">👋 Hey there, I'm Arjun Ghimire</h1>
-<h3 align="center">🚀 Fullstack Developer • Turning ideas into reality, one commit at a time</h3>
+<!-- Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Arjun%20Ghimire&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fullstack%20Developer%20%E2%80%A2%20Web%20%E2%80%A2%20Mobile%20%E2%80%A2%20Desktop&descAlignY=58&descSize=18" width="100%" alt="Header" />
 
 <p align="center">
-  Software developer based in Nepal 🇳🇵, building across web, mobile, and desktop. <br/>
-  I work with <b>Next.js</b> and <b>React Native</b> for product velocity, and I'm increasingly drawn to <b>Rust</b> and <b>Tauri</b> for building fast, lightweight, native-feeling desktop apps. <br/>
-  When I'm not coding, you'll find me deep in the computational side of <b>Vedic astrology</b> — bridging ancient systems with modern software. ✨
-</p>
-
----
-
-## 🛠️ Tech I Work With
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,tauri,nextjs,react,reactnative,typescript,nodejs,tailwind,docker,git,linux" alt="Tech Stack" />
-</p>
-
----
-
-## 🔥 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=arjunghimire&theme=tokyo-night&hide_border=true&custom_title=My%20Contribution%20Graph" width="100%" alt="Contribution Graph">
-</p>
-
----
-
-## 🌱 Currently Building
-
-- 🔭 **Jyotish Sarathi** — Professional-grade Vedic astrology software with deep computational accuracy (Shadbala, Sripati Bhava, multiple ayanamsha systems) → [jyotishsarathi.com](https://jyotishsarathi.com)
-- 🦀 Exploring **Rust + Tauri** for building cross-platform desktop apps that are fast, small, and feel truly native
-
----
-
-## 💡 What I Care About
-
-- ⚡ Building **offline-first, privacy-respecting** apps that just work
-- 🦀 Writing software that's **fast, small, and memory-safe** — Rust is the future
-- 🧮 Solving problems where **domain depth** meets clean engineering
-- 🌍 Crafting software that serves both **global users** and the **Nepali community**
-- 📚 Always learning — whether it's a new framework or a 2,000-year-old system
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-  <a href="https://arjunghimire.github.io/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio">
+  <a href="https://committers.top/nepal_private#arjunghimire">
+    <img src="https://user-badge.committers.top/nepal_private/arjunghimire.svg" alt="committers.top rank in Nepal" />
   </a>
-  <a href="https://linkedin.com/in/arjun-ghimire-9930929a" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://twitter.com/mearjunghimire" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter">
-  </a>
-</div>
+</p>
 
 <p align="center">
-  <i>⭐ From <a href="https://github.com/arjunghimire">arjunghimire</a></i>
+  <a href="https://github.com/arjunghimire">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=%24+whoami;Fullstack+Developer+from+Nepal+%F0%9F%87%B3%F0%9F%87%B5;Next.js+%7C+React+Native+%7C+Rust+%7C+Tauri;Building+fast%2C+native-feeling+apps;git+commit+-m+%22ship+it%22+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
 </p>
+
+<p align="center">
+  <a href="https://arjunghimire.github.io/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=githubpages&logoColor=36BCF7" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/arjun-ghimire-9930929a"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"></a>
+  <a href="https://twitter.com/mearjunghimire"><img src="https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <img src="https://komarev.com/ghpvc/?username=arjunghimire&style=for-the-badge&color=0d1117&label=VIEWS" alt="Profile views">
+</p>
+
+---
+
+### `> cat about_me.rs`
+
+```rust
+struct Developer {
+    name: &'static str,
+    location: &'static str,
+    role: &'static str,
+    stack: Stack,
+    currently_learning: &'static [&'static str],
+    values: &'static [&'static str],
+}
+
+struct Stack {
+    web: &'static [&'static str],
+    mobile: &'static [&'static str],
+    desktop: &'static [&'static str],
+    backend: &'static [&'static str],
+}
+
+const ARJUN: Developer = Developer {
+    name: "Arjun Ghimire",
+    location: "Nepal 🇳🇵",
+    role: "Fullstack Developer",
+    stack: Stack {
+        web: &["Next.js", "React", "TypeScript", "Tailwind"],
+        mobile: &["React Native"],
+        desktop: &["Rust", "Tauri"],
+        backend: &["Node.js", "PostgreSQL", "Docker"],
+    },
+    currently_learning: &["Rust internals", "Systems performance"],
+    values: &["fast", "small", "offline-first", "privacy-respecting"],
+};
+
+fn main() {
+    println!("Thanks for stopping by! Let's build something 🚀");
+}
+```
+
+---
+
+### `> ls ./tech-stack`
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,rust,nextjs,react,nodejs,tailwind&theme=dark&perline=7" alt="Languages and frameworks" /><br/>
+  <img src="https://skillicons.dev/icons?i=tauri,postgres,docker,git,github,linux,vscode&theme=dark&perline=7" alt="Tools" />
+</p>
+
+---
+
+### `> git log --stats`
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=arjunghimire&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arjunghimire&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=arjunghimire&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=arjunghimire&theme=tokyo-night&hide_border=true&bg_color=0d1117&custom_title=Contribution%20Graph" width="100%" alt="Contribution graph" />
+</p>
+
+<!-- Snake: generated by .github/workflows/snake.yml -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arjunghimire/arjunghimire/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arjunghimire/arjunghimire/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/arjunghimire/arjunghimire/output/github-snake-dark.svg" />
+  </picture>
+</p>
+
+<!-- Footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="Footer" />
